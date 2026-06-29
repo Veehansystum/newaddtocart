@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/newaddtocart/static/css/main.816e5b70.css",
+    "main.js": "/newaddtocart/static/js/main.b0bdc318.js",
+    "index.html": "/newaddtocart/index.html",
+    "main.816e5b70.css.map": "/newaddtocart/static/css/main.816e5b70.css.map",
+    "main.b0bdc318.js.map": "/newaddtocart/static/js/main.b0bdc318.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.816e5b70.css",
+    "static/js/main.b0bdc318.js"
+  ]
+}
