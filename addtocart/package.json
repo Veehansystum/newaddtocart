@@ -1,8 +1,8 @@
 {
+  "homepage":"https://Veehansystum.github.io/newaddtocart",
   "name": "myapp",
   "version": "0.1.0",
   "private": true,
-  "homepage": "http://powersystum.github.io/addtocart",
   "dependencies": {
     "@emotion/react": "^11.11.1",
     "@emotion/styled": "^11.11.0",
@@ -27,7 +27,7 @@
   },
   "scripts": {
     "start": "react-scripts start",
-    "predeploy":"npm rub build",
+    "predeploy":"npm run build",
     "deploy":"gh-pages -d build",
     "build": "react-scripts build",
     "test": "react-scripts test",
